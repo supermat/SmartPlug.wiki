@@ -46,7 +46,9 @@ pwd admin
 Allumer : GpioForCrond 1
 Eteindre : GpioForCrond 0
 
-Utilisation via Fiddler
+Accés direct par URL
 ========================
-URL GET : http://192.168.0.25/goform/SystemCommand?command=GetInfo+V
-Entete : Authorization: Basic YWRtaW46YWRtaW4=
+Pour GetInfo
+-------------
+http://192.168.0.25/goform/SystemCommand?command=GetInfo+V&Authorization=Basic YWRtaW46YWRtaW4=
+
