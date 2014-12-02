@@ -37,11 +37,16 @@ Utilisation via un formulaire web
 ==================================
 Voir le fichier Command.html
 
-Accés telnet
-=============
+Utilisation telnet
+===================
 telnet 192.168.0.25
 login admin
 pwd admin
 
 Allumer : GpioForCrond 1
 Eteindre : GpioForCrond 0
+
+Utilisation via Fiddler
+========================
+URL GET : http://192.168.0.25/goform/SystemCommand?command=GetInfo+V
+Entete : Authorization: Basic YWRtaW46YWRtaW4=
