@@ -17,9 +17,13 @@ Liste des commandes :
 GpioForCrond 1 : Allumer
 
 GpioForCrond 0 : Eteindre
+
 GetInfo I : Intensite courante
+
 GetInfo V : Tension courante en milli-Volts
+
 GetInfo W : Consommation courante en centi-Watts
+
 GetInfo E : Conso depuis le dernier reset, en mWatts/h
 
 
