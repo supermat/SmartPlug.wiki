@@ -50,5 +50,12 @@ Accés direct par URL
 ========================
 Pour GetInfo
 -------------
-http://192.168.0.25/goform/SystemCommand?command=GetInfo+V&Authorization=Basic YWRtaW46YWRtaW4=
+http://admin:admin@192.168.0.25/goform/SystemCommand?command=GetInfo+V
 
+Pour Allumer
+-------------
+http://admin:admin@192.168.0.25/goform/SystemCommand?command=GpioForCrond+1
+
+Pour Eteindre
+--------------
+http://admin:admin@192.168.0.25/goform/SystemCommand?command=GpioForCrond+0
