@@ -33,9 +33,6 @@ wget -O - -q --post-data="command=GpioForCrond%201&SystemCommandSubmit=Apply" ht
 Lire le résultat de la commande :
 wget -O - -q http://admin:admin@192.168.0.25/adm/system_command.asp
 
-Utilisation avec curl
-======================
-
 Utilisation via un formulaire web
 ==================================
 Voir le fichier Command.html
