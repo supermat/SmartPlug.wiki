@@ -57,7 +57,7 @@ Eteindre : gpio l 1 0 4000 1 0 4000
 
 Pour information, "gpio" comporte sa propre aide :
 gpio
-Usage: 
+Usage: <br/>
 gpio w - writing test (output)
 gpio r - reading test (input)
 gpio i (<gpio>) - interrupt test for gpio number
