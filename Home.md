@@ -61,8 +61,8 @@ Usage: <br/>
 gpio w - writing test (output)<br/>
 gpio r - reading test (input)<br/>
 gpio i ([gpio]) - interrupt test for gpio number<br/>
-gpio l <gpio> <on> <off> <blinks> <rests> <times><br/>
-- set led on <gpio>(0~24) on/off interval, no. of blinking/resting cycles, times of blinking<br/>
+gpio l [gpio] [on] [off] [blinks] [rests] [times]<br/>
+- set led on [gpio](0~24) on/off interval, no. of blinking/resting cycles, times of blinking<br/>
 
 Cette fonction a été déduite sur base d'un post en anglais concernant le module NEATO : http://www.robotreviews.com/chat/viewtopic.php?f=20&t=17844&start=40 
 
