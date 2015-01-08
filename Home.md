@@ -56,7 +56,7 @@ Allumer : gpio l 1 4000 1 0 0 4000
 Eteindre : gpio l 1 0 4000 1 0 4000
 
 Pour information, "gpio" comporte sa propre aide :
-# gpio
+gpio
 Usage: gpio w - writing test (output)
        gpio r - reading test (input)
        gpio i (<gpio>) - interrupt test for gpio number
