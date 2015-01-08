@@ -58,13 +58,13 @@ Eteindre : gpio l 1 0 4000 1 0 4000
 Pour information, "gpio" comporte sa propre aide :
 gpio
 Usage: 
-       gpio w - writing test (output)
+      * gpio w - writing test (output)
 
-       gpio r - reading test (input)
+      * gpio r - reading test (input)
 
-       gpio i (<gpio>) - interrupt test for gpio number
+      * gpio i (<gpio>) - interrupt test for gpio number
 
-       gpio l <gpio> <on> <off> <blinks> <rests> <times>
+      * gpio l <gpio> <on> <off> <blinks> <rests> <times>
 
             - set led on <gpio>(0~24) on/off interval, no. of blinking/resting cycles, times of blinking
 
