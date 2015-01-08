@@ -58,15 +58,11 @@ Eteindre : gpio l 1 0 4000 1 0 4000
 Pour information, "gpio" comporte sa propre aide :
 gpio
 Usage: 
-      * gpio w - writing test (output)
-
-      * gpio r - reading test (input)
-
-      * gpio i (<gpio>) - interrupt test for gpio number
-
-      * gpio l <gpio> <on> <off> <blinks> <rests> <times>
-
-            - set led on <gpio>(0~24) on/off interval, no. of blinking/resting cycles, times of blinking
+gpio w - writing test (output)
+gpio r - reading test (input)
+gpio i (<gpio>) - interrupt test for gpio number
+gpio l <gpio> <on> <off> <blinks> <rests> <times>
+- set led on <gpio>(0~24) on/off interval, no. of blinking/resting cycles, times of blinking
 
 Cette fonction a été déduite sur base d'un post en anglais concernant le module NEATO : http://www.robotreviews.com/chat/viewtopic.php?f=20&t=17844&start=40 
 
