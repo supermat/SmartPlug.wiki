@@ -60,7 +60,7 @@ gpio<br/>
 Usage: <br/>
 gpio w - writing test (output)<br/>
 gpio r - reading test (input)<br/>
-gpio i (<gpio>) - interrupt test for gpio number<br/>
+gpio i ([gpio]) - interrupt test for gpio number<br/>
 gpio l <gpio> <on> <off> <blinks> <rests> <times><br/>
 - set led on <gpio>(0~24) on/off interval, no. of blinking/resting cycles, times of blinking<br/>
 
