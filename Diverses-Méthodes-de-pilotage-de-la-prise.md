@@ -26,6 +26,8 @@ GetInfo W : Consommation courante en centi-Watts
 
 GetInfo E : Conso depuis le dernier reset, en mWatts/h
 
+uptime : Durée depuis le demarrage du plug
+
 
 Utilisation avec wget
 ======================
