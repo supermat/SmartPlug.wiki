@@ -5,6 +5,9 @@ http://www.dealabs.com/bons-plans/prise-wifi-/85521?page=36
 Il faut remplacer l'IP 192.168.0.25 par votre IP.
 Le login/Mot de pase par défaut est admin/admin
 
+Intégration à Domoticz
+=======================
+https://matdomotique.wordpress.com/2016/05/06/domoticz-et-les-prises-wifi-maginon/
 
 Acces aux pages web hebergées par la prise
 ===========================================
